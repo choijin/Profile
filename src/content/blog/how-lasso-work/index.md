@@ -35,7 +35,7 @@ subject to:
 ![Pasted Graphic 70.png](Attachments/82ABD821-5FFD-4FA9-B3CC-99F17FFB85B2.png)  
 where t determines how large the coefficients are allowed to become.  
   
-##   
+
 ## Geometric: Why Coefficients to Zero  
   
 **Terms**  
@@ -81,10 +81,11 @@ The loss function becomes:
 ![Pasted Graphic 31.png](Attachments/76E74E0F-EAB4-4591-8B86-7F7DBF7DEE32.png)  
 When we take the gradient, we get in the form:  
 ![Pasted Graphic 74.png](Attachments/E012C80C-1E6D-4C5E-9951-7AAF55CC5CC0.png)  
+
 If we define the terms as:  
-![zj = X]p(9)](Attachments/174DD46C-FFD1-4663-A59F-723782FD9DA6.png)  
+![723782FD9DA6](Attachments/174DD46C-FFD1-4663-A59F-723782FD9DA6.png)  
 We can simplify the equation to:  
-![C(Bj) = - 2j+ a;Bj + \s;](Attachments/5965638F-5200-4D7B-98C2-6E10E15A491C.png)  
+![6E10E15A491C](Attachments/5965638F-5200-4D7B-98C2-6E10E15A491C.png)  
 * **z_j**: proportional to the correlation between predictor x_j and the remaining residual after subtracting the contribution of all other predictors from y  
 * **α_j**: x_j.T@x_j . If predictors are standardized, this is 1.  
 * **s**: subgradient  
