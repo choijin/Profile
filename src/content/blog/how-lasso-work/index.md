@@ -23,9 +23,9 @@ where:
 * lambda controls the regularization strength  
   
 Note:  
->     * We need to **scale** the variables because the coefficients directly affect the loss function, and coefficients are dependent on the size of the variables. If we don’t scale, large predictors with small coefficients will be penalized less.  
-> 
->     * If relationship with x and y are non-linear, then LASSO may fail to capture  
+* We need to **scale** the variables because the coefficients directly affect the loss function, and coefficients are dependent on the size of the variables. If we don’t scale, large predictors with small coefficients will be penalized less.  
+ 
+* If relationship with x and y are non-linear, then LASSO may fail to capture  
   
   
 ## Constrained Form  
