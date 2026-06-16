@@ -8,7 +8,7 @@ repoURL: "https://github.com/choijin/MLOps"
 
 ![MLOps](./mlops_diagram.png)
 
-This project was about getting hands-on experience with the full MLOps workflow, perhaps less about the dataset itself. I used a common public prediction dataset because I wanted to focus on the system around the model: training, tracking, model selection, deployment, and exposing predictions through an API. 
+The focus of this project was to get a hands-on experience with the full MLOps workflow. I used a common public prediction dataset, and I worked on the system around the model: training, tracking, model selection, deployment, and exposing predictions through an API. 
 
 - Designed and implemented an end-to-end prediction pipeline using Python, MLflow, FastAPI, and Docker.
 - Built modular components for training, feature engineering, model evaluation, model comparison, and prediction.
@@ -16,7 +16,7 @@ This project was about getting hands-on experience with the full MLOps workflow,
 - Deployed selected models through a FastAPI prediction service with request/response schemas and prediction tests.
 - Containerized the MLflow tracking server, training workflow, and inference API with Docker Compose for reproducible local development and API testing.
 
-The project is structured around three stages:
+The project is structured around three stages, wanting to illustrate how a data scientist would go from initial research, model building, to productionizing the model:
 
 ```text
 01_initial_ml_build/  -> initial notebook exploration

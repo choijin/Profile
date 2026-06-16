@@ -2,14 +2,11 @@
 title: "How SageMaker Runs a Training Job"
 description: "A practical walkthrough of Docker images, ECR, SageMaker estimators, S3 inputs, and model artifacts."
 date: "2026-05-10"
-order: 13
 category: "ML Systems"
 tags: ["AWS", "SageMaker", "Docker"]
 ---
 
-SageMaker made more sense to me when I stopped thinking of it as a mysterious AWS service and started thinking of it as a managed way to run a containerized training script.
-
-The container defines the environment. SageMaker decides where and how to run it.
+Simply put, SageMaker is a managed way to run a containerized training script. The container defines the environment. SageMaker decides where and how to run it.
 
 ## The moving pieces
 

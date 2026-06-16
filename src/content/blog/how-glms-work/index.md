@@ -2,12 +2,11 @@
 title: "How GLMs Work"
 description: "A practical walkthrough of GLM likelihood, link functions, mean-variance relationships, deviance, dispersion, and optimization."
 date: "2024-02-10"
-order: 1
 category: "Data Science"
 tags: ["GLM", "Statistics", "Modeling"]
 ---
 
-Here are my notes on GLM, and why it is commonly used. First, GLM is an interpretable model that is used in industries with heavy regulation. Also, it is a very flexible model because you can pick the family of distribution that fits the taret.
+Here are my notes on GLM, and why it is commonly used across industries and research. First, GLM is an interpretable model that is used in industries with heavy regulation. Also, it is a very flexible model because you can pick the family of distribution that fits the taret.
 
 To begin, GLM is modeling the conditional mean, but it does so through a **distribution** and a **link function**.
 

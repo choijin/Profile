@@ -2,7 +2,6 @@
 title: "Understanding GLM Coefficients"
 description: "How GLM coefficients are interpreted, and why correlated predictors can make that interpretation unstable."
 date: "2024-03-15"
-order: 2
 category: "Data Science"
 tags: ["GLM", "Coefficients", "Multicollinearity"]
 ---

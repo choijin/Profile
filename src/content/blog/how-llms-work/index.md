@@ -2,12 +2,11 @@
 title: "How LLMs Work"
 description: "Notes on next-token prediction, tokenization, embeddings, attention, MLPs, training, inference, hallucination, and nondeterminism."
 date: "2025-01-18"
-order: 8
 category: "Data Science"
 tags: ["LLM", "Attention", "Transformers"]
 ---
 
-At the highest level, an LLM is a **next-token predictor**.
+At the highest level, I would like to think that an LLM is a **next-token predictor**.
 
 Given a sequence of tokens, it produces a probability distribution over what token should come next. Training is basically making the model assign high probability to the correct next token.
 
