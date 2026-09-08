@@ -2,7 +2,7 @@
 title: "Prediction MLOps Pipeline"
 description: "An end-to-end MLOps project for training, tracking, selecting, and serving a machine learning model through an API."
 date: "2026-05-30"
-order: 0
+order: 1
 repoURL: "https://github.com/choijin/MLOps"
 ---
 
@@ -20,8 +20,8 @@ The project is structured around three stages, wanting to illustrate how a data 
 
 ```text
 01_initial_ml_build/  -> initial notebook exploration
-02_model_training/   -> training pipeline, feature code, model comparison, Airflow DAG
-03_deployment/       -> FastAPI app, Dockerfile, bundled model, prediction tests
+02_model_training/    -> training pipeline, feature code, model comparison, Airflow DAG
+03_deployment/        -> FastAPI app, Dockerfile, bundled model, prediction tests
 ```
 
 The API can serve either a selected MLflow run or a bundled local model. If a `RUN_ID` is provided, the service loads the model from MLflow:
