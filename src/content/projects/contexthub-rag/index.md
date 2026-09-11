@@ -6,6 +6,8 @@ order: 0
 repoURL: "https://github.com/choijin/ContextHub"
 ---
 
+![Project Architecture](./architecture.png)
+
 The focus of this project was to understand how a retrieval-augmented generation (RAG) system works, from document ingestion through cloud deployment. 
 
 - Built an offline ingestion pipeline with PyMuPDF, recursive chunking, SentenceTransformer embeddings, a FAISS vector index, and SQLite source metadata.
@@ -34,5 +36,34 @@ User question
 I used a layered architecture to keep the domain models and application workflows independent from concrete tools such as FAISS, SQLite, and Hugging Face. This made it possible to test the core behavior with deterministic fakes while keeping hosted LLM calls and production credentials outside the test suite.
 
 For deployment, I chose Google Cloud to apply concepts I already knew from AWS in a different cloud ecosystem (and it gave $300 free credit to use :D). The current setup runs Streamlit and FastAPI as two containers in one private Cloud Run service, stores images in Artifact Registry, loads the LLM token from Secret Manager, and uses GitHub OIDC credentials. I also incorporated a CI/CD pipeline into the repo.
+
+```text
+                         DEPLOYMENT
+
+GitHub Repository
+       |
+       v
+GitHub Actions
+  |          |
+  |          +---- OIDC authentication ----> Google Cloud
+  |
+  +---- Build container image ----> Artifact Registry
+                                         |
+                                         v
+                               +---------------------+
+User Browser ---- IAP -------> | Cloud Run (private) |
+                               |                     |
+                               | Streamlit :8080     |
+                               |       |             |
+                               |       v             |
+                               | FastAPI :8000       |
+                               +----------+----------+
+                                          |
+                                          v
+                                  Hugging Face API
+
+Secret Manager ---- HuggingFace token ---> FastAPI
+OpenTofu + GCS state --------------------> Cloud Run configuration
+```
 
 Future improvements would include adding a reranking structure to improve retrieval, making the infrastructure code more complete, and deploying separate Cloud Run services so the API backend can stay private. But for now, I think I am happy with where I am...
