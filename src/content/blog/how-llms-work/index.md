@@ -14,9 +14,9 @@ Given a sequence of tokens, it produces a probability distribution over what tok
 Loss = - sum_t log P(x_t | x_<t)
 ```
 
-This is cross-entropy loss, or negative log-likelihood. If the model puts high probability on the true next token, the loss is small. If it puts low probability on the true next token, it gets a big penalty.
+This is cross-entropy loss (or negative log-likelihood). If the model puts high probability on the true next token, the loss is small. If it puts low probability on the true next token, it gets a big penalty.
 
-Text has to become tokens. Tokens become vectors. Those vectors pass through attention and MLP layers again and again. At the end, the model looks at the last hidden vector and turns it into probabilities over the vocabulary.
+Text has to become tokens, and tokens become vectors. Those vectors pass through attention and MLP layers again and again. At the end, the model looks at the last hidden vector and turns it into probabilities over the vocabulary.
 
 ## Training vs. inference
 
