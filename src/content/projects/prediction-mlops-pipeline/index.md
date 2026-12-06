@@ -3,7 +3,7 @@ title: "Prediction MLOps Pipeline"
 description: "An end-to-end MLOps project for training, tracking, selecting, and serving a machine learning model through an API."
 date: "2026-05-30"
 order: 1
-repoURL: "https://github.com/choijin/MLOps"
+repoURL: "https://github.com/choijin/mlops"
 ---
 
 ![MLOps](./mlops_diagram.png)

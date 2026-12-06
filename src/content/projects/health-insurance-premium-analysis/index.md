@@ -3,8 +3,8 @@ title: "Health Insurance Premium Price Analysis"
 description: "Health insurance premium analysis using causal inference, regression, clustering, and machine learning methods."
 date: "2025-04-01"
 order: 6
-demoURL: "https://choijin.github.io/Health_Insurance_Analysis/"
-repoURL: "https://github.com/choijin/Health_Insurance_Analysis"
+demoURL: "https://choijin.github.io/health-insurance-analysis/"
+repoURL: "https://github.com/choijin/health-insurance-analysis"
 ---
 
 ![Health Insurance Premium Price Analysis](./age_distribution.png)

@@ -3,7 +3,7 @@ title: "ContextHub RAG Application"
 description: "A citation-grounded RAG application for querying a PDF corpus through a tested API and Streamlit interface."
 date: "2026-09-07"
 order: 0
-repoURL: "https://github.com/choijin/ContextHub"
+repoURL: "https://github.com/choijin/context-hub"
 ---
 
 ![Project Architecture](./architecture.png)

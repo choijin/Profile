@@ -3,8 +3,8 @@ title: "Music Recommender System"
 description: "A PySpark recommender system for large-scale music listening data stored in HDFS."
 date: "2025-06-01"
 order: 2
-demoURL: "https://choijin.github.io/Music_Recommender_System/"
-repoURL: "https://github.com/choijin/Music_Recommender_System"
+demoURL: "https://choijin.github.io/music-recommender-system/"
+repoURL: "https://github.com/choijin/music-recommender-system"
 ---
 
 This big data project uses PySpark to extract and transform large-scale music listening data stored in HDFS and build a collaborative-filtering recommender system.
